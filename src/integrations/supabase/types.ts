@@ -20,6 +20,7 @@ export type Database = {
           notification_email: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           id?: number
           notification_email?: string | null
@@ -38,6 +39,7 @@ export type Database = {
           slug: string
           views: number
         }
+        ComputedFields: never
         Insert: {
           last_viewed_at?: string
           slug: string
@@ -64,6 +66,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           content?: string
@@ -102,6 +105,7 @@ export type Database = {
           read: boolean
           subject: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -132,6 +136,7 @@ export type Database = {
           quantity: number
           unit_price: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -185,6 +190,7 @@ export type Database = {
           tracking_number: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           currency?: string
@@ -234,6 +240,7 @@ export type Database = {
           stripe_payment_link: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -269,6 +276,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -308,6 +316,7 @@ export type Database = {
           updated_at: string
           youtube_url: string | null
         }
+        ComputedFields: never
         Insert: {
           amazon_music_url?: string | null
           apple_podcasts_url?: string | null
@@ -357,6 +366,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
